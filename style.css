@@ -1,0 +1,273 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#050505;
+    color:white;
+    overflow-x:hidden;
+}
+
+header{
+    width:100%;
+    position:fixed;
+    top:0;
+    z-index:1000;
+    background:rgba(0,0,0,0.5);
+    backdrop-filter:blur(10px);
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 10%;
+}
+
+.logo{
+    font-size:2rem;
+    color:#00ffff;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#00ffff;
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:120px 10%;
+    gap:50px;
+}
+
+.hero-text h3{
+    font-size:1.5rem;
+    color:#aaa;
+}
+
+.hero-text h1{
+    font-size:4rem;
+    margin:10px 0;
+}
+
+.hero-text h2{
+    color:#00ffff;
+    margin-bottom:20px;
+}
+
+.hero-text p{
+    line-height:1.8;
+    color:#bbb;
+    max-width:600px;
+}
+
+.hero-image img{
+    width:350px;
+    height:350px;
+    object-fit:cover;
+    border-radius:40%;
+    border:5px solid #00ffff;
+    box-shadow:0 0 50px #00ffff;
+    animation:float 3s ease-in-out infinite;
+}
+
+@keyframes float{
+    0%{transform:translateY(0px);}
+    50%{transform:translateY(-20px);}
+    100%{transform:translateY(0px);}
+}
+
+.buttons{
+    margin-top:30px;
+}
+
+.btn,
+.btn-outline{
+    padding:14px 30px;
+    margin-right:15px;
+    text-decoration:none;
+    border-radius:30px;
+    transition:0.3s;
+    display:inline-block;
+}
+
+.btn{
+    background:#00ffff;
+    color:black;
+    font-weight:bold;
+}
+
+.btn:hover{
+    transform:scale(1.1);
+}
+
+.btn-outline{
+    border:2px solid #00ffff;
+    color:#00ffff;
+}
+
+.btn-outline:hover{
+    background:#00ffff;
+    color:black;
+}
+
+.socials{
+    margin-top:30px;
+}
+
+.socials a{
+    color:white;
+    font-size:1.5rem;
+    margin-right:20px;
+    transition:0.3s;
+}
+
+.socials a:hover{
+    color:#00ffff;
+}
+
+section{
+    padding:100px 10%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:3rem;
+    margin-bottom:50px;
+    color:#00ffff;
+}
+
+.about-card,
+.project-card,
+.skill-card{
+    background:#111;
+    border:1px solid #222;
+    transition:0.3s;
+}
+
+.about-card{
+    padding:40px;
+    border-radius:20px;
+    line-height:2;
+    text-align:center;
+}
+
+.skills-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+    gap:25px;
+}
+
+.skill-card{
+    padding:30px;
+    text-align:center;
+    border-radius:20px;
+    font-size:1.2rem;
+}
+
+.skill-card:hover,
+.project-card:hover,
+.about-card:hover{
+    transform:translateY(-10px);
+    border-color:#00ffff;
+    box-shadow:0 0 20px #00ffff55;
+}
+
+.project-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.project-card{
+    padding:35px;
+    border-radius:20px;
+}
+
+.project-card h3{
+    margin-bottom:15px;
+}
+
+.project-card p{
+    color:#bbb;
+    line-height:1.8;
+}
+
+.contact-container{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+.contact-btn{
+    text-decoration:none;
+    padding:15px 30px;
+    border-radius:30px;
+    background:#00ffff;
+    color:black;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.contact-btn:hover{
+    transform:scale(1.1);
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    border-top:1px solid #222;
+    color:#888;
+}
+
+.cursor{
+    width:20px;
+    height:20px;
+    border:2px solid #00ffff;
+    border-radius:50%;
+    position:fixed;
+    transform:translate(-50%,-50%);
+    pointer-events:none;
+    z-index:9999;
+}
+
+@media(max-width:900px){
+
+    nav ul{
+        display:none;
+    }
+
+    .hero{
+        flex-direction:column-reverse;
+        text-align:center;
+    }
+
+    .hero-text h1{
+        font-size:3rem;
+    }
+
+    .hero-image img{
+        width:280px;
+        height:280px;
+    }
+
+}
